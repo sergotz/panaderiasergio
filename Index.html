@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dulce Tentación</title>
+    <link rel="stylesheet" href="css/estiloPanaderia.css" />
+    <script src="js/funciones.js" defer></script>
+</head>
+<body>
+    <header id="inicio">
+        <h1>Dulce Tentación</h1>
+        <p>El sabor que alegra tu día</p>
+        <button id="btnBienvenida" onclick="mensajeBienvenida()">Conócenos</button>
+    </header>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+        <a href="login.php">Login</a>
+    </nav>
+    <main>
+        <section id="nosotros">
+            <h2>Nosotros</h2>
+            <p>Somos una panadería dedicada a elaborar pan y donas frescas todos los días.</p>
+        </section>
+
+        <section id="productos">
+            <h2>Nuestros productos</h2>
+            <div class="galeria">
+                <article class="producto">
+                    <img src="img/dona.jpg" alt="Donas glaseadas" onclick="ampliarImagen(this)" />
+                    <h3>Donas glaseadas</h3>
+                    <p>Ricas donas.</p>
+                    <button onclick="seleccionarProducto('Donas')">Seleccionar</button>
+                </article>
+                <article class="producto">
+                    <img src="img/concha.jpg" alt="Conchas" onclick="ampliarImagen(this)" />
+                    <h3>Conchas</h3>
+                    <p>Deliciosas conchas.</p>
+                    <button onclick="seleccionarProducto('Conchas')">Seleccionar</button>
+                </article>
+                <article class="producto">
+                    <img src="img/polvorones.jpg" alt="Polvorones" onclick="ampliarImagen(this)" />
+                    <h3>Polvorones</h3>
+                    <p>Polvorones azucarados.</p>
+                    <button onclick="seleccionarProducto('Polvorones')">Seleccionar</button>
+                </article>
+                <article class="producto">
+                    <img src="img/bolillo.jpg" alt="Bolillo" onclick="ampliarImagen(this)" />
+                    <h3>Bolillos</h3>
+                    <p>Bolillos calientitos.</p>
+                    <button onclick="seleccionarProducto('Bolillo')">Seleccionar</button>
+                </article>
+            </div>
+        </section>
+
+        <div id="visor" onclick="cerrarImagen()">
+            <span class="cerrar">×</span>
+            <img id="imagen-ampliada" alt="Imagen ampliada" />
+        </div>
+
+        <section id="elaboracion">
+            <h2>Proceso de elaboración</h2>
+            <ol>
+                <li>Preparar los ingredientes</li>
+                <li>Mezclar y amasar</li>
+                <li>Dejar reposar la masa</li>
+                <li>Hornear el producto</li>
+                <li>Empacar y exhibir</li>
+            </ol>
+        </section>
+
+        <section id="inventario">
+            <h2>Productos disponibles</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Precio</th>
+                        <th>Existencias</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Donas</td>
+                        <td>$15</td>
+                        <td>20</td>
+                    </tr>
+                    <tr>
+                        <td>Conchas</td>
+                        <td>$12</td>
+                        <td>30</td>
+                    </tr>
+                    <tr>
+                        <td>Pan artesanal</td>
+                        <td>$35</td>
+                        <td>15</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="pedido">
+            <h2>Realiza tu pedido</h2>
+            <form id="formPedido">
+                <label>Nombre del cliente:</label>
+                <input type="text" id="nombre" required />
+                <label>Correo electrónico:</label>
+                <input type="email" id="correo" required />
+                <label>Selecciona un producto:</label>
+                <select id="producto">
+                    <option value="Donas">Donas</option>
+                    <option value="Conchas">Conchas</option>
+                    <option value="Pan artesanal">Pan artesanal</option>
+                </select>
+                <label>Cantidad:</label>
+                <input type="number" id="cantidad" min="1" required />
+                <label>Comentarios:</label>
+                <textarea id="comentarios"></textarea>
+                <button type="submit">Enviar pedido</button>
+            </form>
+        </section>
+
+        <section id="contacto">
+            <h2>Contáctanos</h2>
+            <p>Teléfono: 443 123 4567</p>
+            <p>Horario: Lunes a sábado de 8:00 a 20:00 horas.</p>
+        </section>
+    </main>
+    <footer>
+        <p>2026 Dulce Tentación</p>
+        <p>Contacto: dulcetentacion@gmail.com</p>
+    </footer>
+</body>
+</html>

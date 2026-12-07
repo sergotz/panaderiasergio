@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+#login {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#login form {
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 2px 8px #999;
+}
+#login h2 {
+    text-align: center;
+    color: #54290a96;
+}
+#login form button {
+    width: 100%;
+}
+#panel {
+    display: none;
+    min-height: 100vh;
+}
+.contenedor {
+    display: flex;
+    min-height: 100vh;
+}
+.sinEstilo {
+    all: unset;
+    box-sizing: border-box;
+}
+.sidebar {
+    width: 240px;
+    background-color: #8b4513;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+    box-shadow: 0 2px 8px #999;
+}
+.sidebar h2 {
+    text-align: center;
+    border-bottom: 2px solid #f4c7a1;
+    padding-bottom: 15px;
+}
+.sidebar nav {
+    background-color: transparent;
+    padding: 0;
+    text-align: left;
+}
+.sidebar nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 10px;
+    margin-top: 8px;
+    border-radius: 5px;
+}
+.sidebar nav a:hover {
+    background-color: #e89a76;
+    color: white;
+}
+.contenido {
+    flex: 1;
+    min-width: 0;
+}
+.barra-superior {
+    background-color: #f4c7a1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+    box-shadow: 0 2px 8px #999;
+}
+.barra-superior h2 {
+    margin: 0;
+    color: #663300;
+}
+.usuario {
+    color: #663300;
+    font-weight: bold;
+}
+.principal {
+    padding: 25px;
+}
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.tarjeta {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #999;
+    flex: 1;
+    min-width: 180px;
+}
+.tarjeta h3 {
+    color: #8b4513;
+}
+.cerrar {
+    background-color: #663300;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+@media (max-width: 700px) {
+    .contenedor {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+    }
+    .sidebar nav a {
+        text-align: center;
+    }
+    .barra-superior {
+        flex-direction: column;
+        text-align: center;
+    }
+}
